@@ -48,9 +48,6 @@ Full Stack Software Development Engineer specializing in **backend architecture*
 
 ### **Programming Languages**
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 
 ### **Cloud & DevOps**
@@ -90,7 +87,7 @@ Continuously expanding expertise in:
 
 <div align="center">
 
-📧 [avanishguptaaza@gmail.com](mailto:avanishguptaaza@gmail.com) | 💼 [LinkedIn](https://linkedin.com/in/avanish-kumar-gupta-332947409) | 🐙 [GitHub](https://github.com/avanishgupta07) | 🧩 [LeetCode](https://leetcode.com/u/avanishguptaaza)
+📧 [avanishguptaaza@gmail.com](mailto:avanishguptaaza@gmail.com) 
 
 </div>
 
