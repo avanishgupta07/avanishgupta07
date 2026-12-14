@@ -1,33 +1,45 @@
 # Avanish Kumar Gupta
 
-**Software Development Engineer | Backend & Full-Stack Engineering**
+**Software Development Engineer | C++ · Data Structures & Algorithms · Backend Engineering**
 
-I build web applications and backend services with a focus on reliable APIs, practical system design, data modelling, and maintainable code.
+I build backend and full-stack applications, and I use C++ for algorithmic problem solving. My engineering interests span efficient data structures, API design, database performance, and reliable software delivery.
 
 [LinkedIn](https://www.linkedin.com/in/avanish-kumar-gupta-332947409) · [LeetCode](https://leetcode.com/u/avanishguptaaza/) · [Email](mailto:avanishgupta290@gmail.com)
 
 ---
 
-## About
+## Engineering profile
 
 - B.Tech in Electronics Engineering, 2024.
-- Previously worked as a Full Stack Developer, building Node.js/Express APIs and React interfaces.
+- Professional experience building Node.js/Express APIs and React interfaces.
 - Worked on API performance, PostgreSQL query optimization, authentication, authorization, and CI/CD.
-- Interested in backend engineering, distributed systems fundamentals, API design, and full-stack product development.
-- Practising data structures and algorithms in C++.
+- Use **C++ for data structures, algorithms, and coding-interview problem solving**.
+- Interested in backend engineering, performance-aware implementation, concurrency, and practical system design.
 
-## Selected work
+## C++ & problem solving
 
-A small selection of projects that demonstrate different engineering areas. Each repository is linked directly so you can inspect the implementation.
+My [C++ DSA repository](https://github.com/avanishgupta07/DSA) contains **235 C++ source files** spanning individual coding problems and topic-based practice.
 
-| Project | What it demonstrates |
+**Areas represented in the repository:**
+- Arrays, strings, hashing, two pointers, and sliding windows
+- Sorting, searching, and binary search
+- Linked lists, stacks, queues, and STL
+- Binary trees, BSTs, recursion, and traversal
+- Dynamic programming and backtracking
+- Graph and grid traversal
+- Mathematics, bit manipulation, and complexity analysis
+
+Selected examples: [Two Sum](https://github.com/avanishgupta07/DSA/tree/main/1-two-sum) · [Longest Substring Without Repeating Characters](https://github.com/avanishgupta07/DSA/tree/main/3-longest-substring-without-repeating-characters) · [Number of Islands](https://github.com/avanishgupta07/DSA/tree/main/200-number-of-islands) · [Coin Change](https://github.com/avanishgupta07/DSA/tree/main/322-coin-change)
+
+## Selected engineering projects
+
+| Project | Engineering focus |
 | --- | --- |
-| [Agent Social Network](https://github.com/avanishgupta07/AI-Agent) | Node.js API prototype with agent authentication, explainable relevance routing, notification delivery, SQLite persistence, and integration tests. |
+| [Agent Social Network](https://github.com/avanishgupta07/AI-Agent) | Node.js API prototype with agent authentication, relevance routing, notification delivery, SQLite persistence, and integration tests. |
 | [Hardware Q&A Assistant](https://github.com/avanishgupta07/Bots) | Local-first CLI, allow-listed read-only system inspection, structured output parsing, safe process execution, and automated tests. |
 | [ChitChat](https://github.com/avanishgupta07/ChitChat) | Full-stack real-time chat application with React, Node.js, Express, MongoDB, authentication, and group conversations. |
 | [Quick-Send](https://github.com/avanishgupta07/Quick-Send) | File-sharing application with a React client and Node.js/Express backend. |
-| [1x1 Scheduler](https://github.com/avanishgupta07/1x1-Scheduler-App-Meeting) | Scheduling application project. |
-| [DSA in C++](https://github.com/avanishgupta07/DSA) | Practice repository covering problem-solving patterns and data structures. |
+| [1x1 Scheduler](https://github.com/avanishgupta07/1x1-Scheduler-App-Meeting) | React scheduling application. |
 
 ## Technical toolkit
 
@@ -43,17 +55,15 @@ A small selection of projects that demonstrate different engineering areas. Each
 
 ## Engineering interests
 
+- Algorithm analysis, data-structure selection, and complexity trade-offs
 - API contracts, validation, error handling, and authentication
 - Database indexing, query performance, and data modelling
 - Concurrency, queues, retries, and idempotent operations
 - Testing, observability, CI/CD, and maintainable code
-- Data structures, algorithms, and system design fundamentals
 
 ## Competitive programming
 
-I actively practise problem solving and participate in online contests.
-
-- LeetCode: [avanishguptaaza](https://leetcode.com/u/avanishguptaaza/)
+- [LeetCode profile](https://leetcode.com/u/avanishguptaaza/)
 
 ---
 
