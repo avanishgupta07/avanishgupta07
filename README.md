@@ -1,74 +1,62 @@
-<div align="center">
-
 # Avanish Kumar Gupta
 
-**Software Engineer | Backend & Full-Stack Development**
+**Software Development Engineer | Backend & Full-Stack Engineering**
 
-Building reliable APIs, data-driven applications, and practical software systems.
+I build web applications and backend services with a focus on reliable APIs, practical system design, data modelling, and maintainable code.
 
-[LinkedIn](https://www.linkedin.com/in/avanish-kumar-gupta-332947409) · [LeetCode](https://leetcode.com/u/avanishguptaaza/) · [Codeforces](https://codeforces.com/profile/avanishgupta07) · [Email](mailto:avanishguptaaza@gmail.com)
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/avanish-kumar-gupta-332947409) · [LeetCode](https://leetcode.com/u/avanishguptaaza/) · [Codolio](https://codolio.com/profile/avanishgupta) · [Email](mailto:avanishguptaaza@gmail.com)
 
 ---
 
 ## About
 
-I'm a software engineer with professional experience building and improving web applications, backend services, and REST APIs. I enjoy solving engineering problems across API design, database performance, authentication, and full-stack development.
+- B.Tech in Electronics Engineering, 2024.
+- Previously worked as a Full Stack Developer, building Node.js/Express APIs and React interfaces.
+- Worked on API performance, PostgreSQL query optimization, authentication, authorization, and CI/CD.
+- Interested in backend engineering, distributed systems fundamentals, API design, and full-stack product development.
+- Practising data structures and algorithms in C++.
 
-- Built and maintained **15+ production Node.js/Express REST APIs**.
-- Improved API response latency by approximately **40%** through backend and database optimizations.
-- Reduced a PostgreSQL query's execution time from **~800 ms to ~480 ms** through indexing and query optimization.
-- Implemented authentication and authorization flows using **OAuth 2.0, JWT, and RBAC**.
-- Worked with CI/CD workflows using **GitHub Actions**.
+## Selected work
 
-Currently focused on backend engineering, data structures and algorithms, system design fundamentals, and writing maintainable production-quality code.
+A small selection of projects that demonstrate different engineering areas. Each repository is linked directly so you can inspect the implementation.
 
-## Technical Skills
+| Project | What it demonstrates |
+| --- | --- |
+| [Agent Social Network](https://github.com/avanishgupta07/AI-Agent) | Node.js API prototype with agent authentication, explainable relevance routing, notification delivery, SQLite persistence, and integration tests. |
+| [Hardware Q&A Assistant](https://github.com/avanishgupta07/Bots) | Local-first CLI, allow-listed read-only system inspection, structured output parsing, safe process execution, and automated tests. |
+| [ChitChat](https://github.com/avanishgupta07/ChitChat) | Full-stack real-time chat application with React, Node.js, Express, MongoDB, authentication, and group conversations. |
+| [Quick-Send](https://github.com/avanishgupta07/Quick-Send) | File-sharing application with a React client and Node.js/Express backend. |
+| [1x1 Scheduler](https://github.com/avanishgupta07/1x1-Scheduler-App-Meeting) | Scheduling application project. |
+| [DSA in C++](https://github.com/avanishgupta07/DSA) | Practice repository covering problem-solving patterns and data structures. |
 
-| Area | Technologies |
-|---|---|
-| Languages | JavaScript, C++, Java, Python, Go, SQL |
-| Backend | Node.js, Express.js, REST APIs, Spring Boot |
-| Frontend | React, Next.js |
-| Databases & Cache | PostgreSQL, MongoDB, MySQL, Redis |
-| Cloud & Tools | AWS (EC2, S3), Git, GitHub Actions, Linux |
-| Engineering | Data Structures & Algorithms, OOP, API Design, Authentication, Database Optimization |
+## Technical toolkit
 
-## Selected Engineering Work
+**Languages:** C++, JavaScript, Java, Python, SQL
 
-I’m prioritizing projects that demonstrate real engineering decisions—not just a collection of tutorial applications.
+**Backend:** Node.js, Express.js, REST APIs, authentication, authorization
 
-- **Backend systems & APIs** — API design, validation, authentication, error handling, and database integration.
-- **Full-stack applications** — React-based interfaces connected to backend services.
-- **Developer problem solving** — Data structures, algorithms, and competitive programming.
+**Frontend:** React, Next.js
 
-Explore my repositories: [github.com/avanishgupta07](https://github.com/avanishgupta07?tab=repositories)
+**Data:** PostgreSQL, MongoDB, Redis
 
-## Problem Solving
+**Tools & Platforms:** Git, GitHub Actions, AWS
 
-- **700+** data-structures-and-algorithms problems solved.
-- **Codeforces:** 1600+ rating.
-- **LeetCode Weekly Contest 516:** Rank **322 / 46,224+**.
-- **LeetCode Biweekly Contest 191:** Rank **362 / 50,000+**.
+## Engineering interests
 
-[LeetCode profile](https://leetcode.com/u/avanishguptaaza/) · [Codeforces profile](https://codeforces.com/profile/avanishgupta07)
+- API contracts, validation, error handling, and authentication
+- Database indexing, query performance, and data modelling
+- Concurrency, queues, retries, and idempotent operations
+- Testing, observability, CI/CD, and maintainable code
+- Data structures, algorithms, and system design fundamentals
 
-## What I'm Working On
+## Competitive programming
 
-- Strengthening backend architecture and system design skills.
-- Building dependable APIs with clear contracts, tests, and documentation.
-- Improving performance, reliability, and observability in applications.
-- Practicing algorithms and problem solving consistently.
+I actively practise problem solving and participate in online contests.
 
-## Contact
+- LeetCode: [avanishguptaaza](https://leetcode.com/u/avanishguptaaza/)
+- Codeforces: [profile](https://codeforces.com/profile/avanishgupta07)
+- Codolio: [problem-solving profile](https://codolio.com/profile/avanishgupta)
 
-- **Email:** [avanishguptaaza@gmail.com](mailto:avanishguptaaza@gmail.com)
-- **LinkedIn:** [Avanish Kumar Gupta](https://www.linkedin.com/in/avanish-kumar-gupta-332947409/)
-- **GitHub:** [@avanishgupta07](https://github.com/avanishgupta07)
+---
 
-<div align="center">
-
-*Open to software engineering opportunities and meaningful engineering collaborations.*
-
-</div>
+*Open to Software Engineer, SDE-1, Backend, and Full-Stack opportunities.*
