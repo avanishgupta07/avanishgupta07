@@ -55,7 +55,6 @@ I actively practise problem solving and participate in online contests.
 
 - LeetCode: [avanishguptaaza](https://leetcode.com/u/avanishguptaaza/)
 - Codeforces: [profile](https://codeforces.com/profile/avanishgupta07)
-- Codolio: [problem-solving profile](https://codolio.com/profile/avanishgupta)
 
 ---
 
