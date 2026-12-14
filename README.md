@@ -29,8 +29,6 @@ My [C++ DSA repository](https://github.com/avanishgupta07/DSA) contains **235 C+
 - Graph and grid traversal
 - Mathematics, bit manipulation, and complexity analysis
 
-Selected examples: [Two Sum](https://github.com/avanishgupta07/DSA/tree/main/1-two-sum) · [Longest Substring Without Repeating Characters](https://github.com/avanishgupta07/DSA/tree/main/3-longest-substring-without-repeating-characters) · [Number of Islands](https://github.com/avanishgupta07/DSA/tree/main/200-number-of-islands) · [Coin Change](https://github.com/avanishgupta07/DSA/tree/main/322-coin-change)
-
 ## Selected engineering projects
 
 | Project | Engineering focus |
