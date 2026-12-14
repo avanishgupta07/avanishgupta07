@@ -1,102 +1,74 @@
 <div align="center">
 
 # Avanish Kumar Gupta
-  
-### Full Stack Software Development Engineer
-*Building scalable, production-grade web applications and cloud-native solutions*
 
-![Status](https://img.shields.io/badge/Status-Open%20to%20Opportunities-brightgreen?style=flat-square)
-![Experience](https://img.shields.io/badge/Expertise-Backend%20%26%20Cloud-blue?style=flat-square)
-![Competitive](https://img.shields.io/badge/Codeforces-1600%2B-red?style=flat-square)
+**Software Engineer | Backend & Full-Stack Development**
 
-</div>
+Building reliable APIs, data-driven applications, and practical software systems.
 
----
-
-## 🎯 About Me
-
-Full Stack Software Development Engineer specializing in **backend architecture**, **API design**, and **cloud deployment**. Experienced in designing and shipping production-grade systems handling complex business logic, database optimization, and high-performance applications. Focused on writing clean, maintainable code with attention to scalability and best practices.
-
-**Core Strengths:**
-- 🏗️ Architecting scalable backend systems and microservices
-- 🔐 Authentication, authorization, and security implementations
-- 📊 Database design, optimization, and query performance
-- ☁️ AWS cloud infrastructure and DevOps pipelines
-- 🚀 Full-stack development with modern tech stacks
-
----
-
-## 💼 Technical Expertise
-
-### **Backend Development**
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST%20APIs-E34C26?style=for-the-badge&logo=html5&logoColor=white)
-
-### **Frontend Development**
-![React.js](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34C26?style=for-the-badge&logo=html5&logoColor=white)
-
-### **Databases & Caching**
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-
-### **Programming Languages**
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-
-### **Cloud & DevOps**
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-Jenkins-5C4EE4?style=for-the-badge&logo=jenkins&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
----
-
-
-
-## 📈 What I Focus On
-
-- **Scalability**: Building systems that grow with your business
-- **Performance**: Optimizing databases, APIs, and application response times
-- **Reliability**: Implementing robust error handling and monitoring
-- **Code Quality**: Writing maintainable, well-documented, production-ready code
-- **Security**: Following best practices for data protection and secure coding
-- **DevOps**: Automating deployments and maintaining infrastructure as code
-
----
-
-## 🎓 Learning & Growth
-
-Continuously expanding expertise in:
-- Advanced system design patterns
-- Cloud-native architecture
-- Performance optimization techniques
-- Modern backend frameworks and tools
-- DevOps and infrastructure automation
-
----
-
-## 📞 Connect With Me
-
-<div align="center">
-
-📧 [avanishguptaaza@gmail.com](mailto:avanishguptaaza@gmail.com) 
+[LinkedIn](https://www.linkedin.com/in/avanish-kumar-gupta-332947409) · [LeetCode](https://leetcode.com/u/avanishguptaaza/) · [Codeforces](https://codeforces.com/profile/avanishgupta07) · [Email](mailto:avanishguptaaza@gmail.com)
 
 </div>
 
 ---
 
+## About
+
+I'm a software engineer with professional experience building and improving web applications, backend services, and REST APIs. I enjoy solving engineering problems across API design, database performance, authentication, and full-stack development.
+
+- Built and maintained **15+ production Node.js/Express REST APIs**.
+- Improved API response latency by approximately **40%** through backend and database optimizations.
+- Reduced a PostgreSQL query's execution time from **~800 ms to ~480 ms** through indexing and query optimization.
+- Implemented authentication and authorization flows using **OAuth 2.0, JWT, and RBAC**.
+- Worked with CI/CD workflows using **GitHub Actions**.
+
+Currently focused on backend engineering, data structures and algorithms, system design fundamentals, and writing maintainable production-quality code.
+
+## Technical Skills
+
+| Area | Technologies |
+|---|---|
+| Languages | JavaScript, C++, Java, Python, Go, SQL |
+| Backend | Node.js, Express.js, REST APIs, Spring Boot |
+| Frontend | React, Next.js |
+| Databases & Cache | PostgreSQL, MongoDB, MySQL, Redis |
+| Cloud & Tools | AWS (EC2, S3), Git, GitHub Actions, Linux |
+| Engineering | Data Structures & Algorithms, OOP, API Design, Authentication, Database Optimization |
+
+## Selected Engineering Work
+
+I’m prioritizing projects that demonstrate real engineering decisions—not just a collection of tutorial applications.
+
+- **Backend systems & APIs** — API design, validation, authentication, error handling, and database integration.
+- **Full-stack applications** — React-based interfaces connected to backend services.
+- **Developer problem solving** — Data structures, algorithms, and competitive programming.
+
+Explore my repositories: [github.com/avanishgupta07](https://github.com/avanishgupta07?tab=repositories)
+
+## Problem Solving
+
+- **700+** data-structures-and-algorithms problems solved.
+- **Codeforces:** 1600+ rating.
+- **LeetCode Weekly Contest 516:** Rank **322 / 46,224+**.
+- **LeetCode Biweekly Contest 191:** Rank **362 / 50,000+**.
+
+[LeetCode profile](https://leetcode.com/u/avanishguptaaza/) · [Codeforces profile](https://codeforces.com/profile/avanishgupta07)
+
+## What I'm Working On
+
+- Strengthening backend architecture and system design skills.
+- Building dependable APIs with clear contracts, tests, and documentation.
+- Improving performance, reliability, and observability in applications.
+- Practicing algorithms and problem solving consistently.
+
+## Contact
+
+- **Email:** [avanishguptaaza@gmail.com](mailto:avanishguptaaza@gmail.com)
+- **LinkedIn:** [Avanish Kumar Gupta](https://www.linkedin.com/in/avanish-kumar-gupta-332947409/)
+- **GitHub:** [@avanishgupta07](https://github.com/avanishgupta07)
+
 <div align="center">
 
-### Let's Build Something Great 🚀
-
-*Open to discussing opportunities, technical collaborations, and interesting projects.*
+*Open to software engineering opportunities and meaningful engineering collaborations.*
 
 </div>
