@@ -4,7 +4,7 @@
 
 I build web applications and backend services with a focus on reliable APIs, practical system design, data modelling, and maintainable code.
 
-[LinkedIn](https://www.linkedin.com/in/avanish-kumar-gupta-332947409) · [LeetCode](https://leetcode.com/u/avanishguptaaza/) · [Email](mailto:avanishguptaaza@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/avanish-kumar-gupta-332947409) · [LeetCode](https://leetcode.com/u/avanishguptaaza/) · [Email](mailto:avanishgupta290@gmail.com)
 
 ---
 
