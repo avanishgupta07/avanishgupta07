@@ -4,7 +4,7 @@
 
 I build web applications and backend services with a focus on reliable APIs, practical system design, data modelling, and maintainable code.
 
-[LinkedIn](https://www.linkedin.com/in/avanish-kumar-gupta-332947409) · [LeetCode](https://leetcode.com/u/avanishguptaaza/) · [Codolio](https://codolio.com/profile/avanishgupta) · [Email](mailto:avanishguptaaza@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/avanish-kumar-gupta-332947409) · [LeetCode](https://leetcode.com/u/avanishguptaaza/) · [Email](mailto:avanishguptaaza@gmail.com)
 
 ---
 
@@ -54,7 +54,6 @@ A small selection of projects that demonstrate different engineering areas. Each
 I actively practise problem solving and participate in online contests.
 
 - LeetCode: [avanishguptaaza](https://leetcode.com/u/avanishguptaaza/)
-- Codeforces: [profile](https://codeforces.com/profile/avanishgupta07)
 
 ---
 
